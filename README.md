@@ -4,9 +4,9 @@ Frontend AI Engineering capstone repository by **Victor Okpe** for the FlyRank A
 
 ## Overview
 
-FlyRank is an AI-powered flight ranking and comparison platform that helps users discover the best deals and routes. This capstone focuses on building a production-grade frontend with seamless AI integration, real-time data handling, and accessible, performant UI.
+This is a Frontend AI Engineering capstone repository for the FlyRank Internship. The capstone focuses on building a production-grade, accessible, AI-native web application using modern frontend technologies. The specific capstone project and requirements will be defined in Week 2's `SPEC.md`.
 
-**[View Live](https://flyrank.vercel.app)** | **[Project Spec](./SPEC.md)**
+**[Project Spec](./SPEC.md)**
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ FlyRank is an AI-powered flight ranking and comparison platform that helps users
 
 ### Installation
 ```bash
-git clone <repo-url>
+git clone https://github.com/Victorbjay/flyrank-fe-ai-capstone.git
 cd flyrank-fe-ai-capstone
 npm install
 ```
@@ -45,9 +45,10 @@ Deploy to Vercel with one click using the Vercel CLI or Git integration.
 
 ## Roadmap
 - [x] **Week 1 (FE-01):** Environment setup, Git conventions, AI toolchain integration
-- [ ] **Week 2 (FE-02):** Core features & spec definition
-- [ ] **Week 3–4:** AI-powered flight search and ranking
-- [ ] **Week 5–6:** Comparative UI and real-time updates
-- [ ] **Week 7–8:** Performance optimization and accessibility audit
+- [ ] **Week 2 (FE-02):** Capstone spec definition & requirements
+- [ ] **Week 3–4:** Capstone skeleton & deployment
+- [ ] **Week 5–6:** AI feature integration
+- [ ] **Week 7–8:** Testing & accessibility audit
+- [ ] **Week 8:** Final capstone polish & delivery
 
 See [SPEC.md](./SPEC.md) for detailed requirements.
